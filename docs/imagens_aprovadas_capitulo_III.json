@@ -1,0 +1,68 @@
+{
+  "obra": "O Mundo das Duas Luas",
+  "capitulo": "III — Os Rastros da Queda",
+  "criterio": "Somente ilustrações com aprovação visual explícita",
+  "nota": "Páginas 11/12 não passam a ser 11B/12B no cânone só por causa de uma etiqueta da arte; as rotas convergem em 11.",
+  "pages": [
+    {
+      "pagina": "01",
+      "aprovacao_visual": "aprovada",
+      "arquivo_original": "O Mundo das Duas Luas_ Rastros da Queda.png",
+      "arquivo_destino": "assets/capitulo_III/aprovadas/pagina_01.png",
+      "tamanho_bytes": 4255131,
+      "fragmentos": 13,
+      "sha256": "db39dc20d91b6374235aa41a5f9597a29a3dae95b73735d93379bb6b288e0f5d",
+      "git_blob_sha1": "16118bdc23cb5ec0897efa8f35e910b5a81797e9"
+    },
+    {
+      "pagina": "02",
+      "aprovacao_visual": "aprovada",
+      "arquivo_original": "O Mundo das Duas Luas_ Onze Machados.png",
+      "arquivo_destino": "assets/capitulo_III/aprovadas/pagina_02.png",
+      "tamanho_bytes": 4152121,
+      "fragmentos": 13,
+      "sha256": "9c496031d6ba9248bd45dd42c5152a17e5b089894c5b6fc1738d7cdd5b7b8d4a",
+      "git_blob_sha1": "8a55ac9fbdc63bacd0a0ebbe49c08fe2106cc74c"
+    },
+    {
+      "pagina": "03",
+      "aprovacao_visual": "aprovada",
+      "arquivo_original": "Rastros da Queda no Bosque Devastado p.png",
+      "arquivo_destino": "assets/capitulo_III/aprovadas/pagina_03.png",
+      "tamanho_bytes": 4281340,
+      "fragmentos": 13,
+      "sha256": "811b20717b8e868d95777c30095839c8df1e5397dc89adca5504356cfd4bc11b",
+      "git_blob_sha1": "f3ae59eed026951d4928229823a7119237ae87ba"
+    },
+    {
+      "pagina": "04",
+      "aprovacao_visual": "aprovada",
+      "arquivo_original": "Página de Fantasia_ Sem Poderes.png",
+      "arquivo_destino": "assets/capitulo_III/aprovadas/pagina_04.png",
+      "tamanho_bytes": 4137019,
+      "fragmentos": 13,
+      "sha256": "1f7784332d5e1c7a3fae57ed325b576a8739cdfd1fc7e786c83a66c4bba82013",
+      "git_blob_sha1": "ac8e8143c3eb510f2abc0d800dfb279f8dfdfdc6"
+    },
+    {
+      "pagina": "05",
+      "aprovacao_visual": "aprovada",
+      "arquivo_original": "A Bifurcação das Duas Luas(1).png",
+      "arquivo_destino": "assets/capitulo_III/aprovadas/pagina_05.png",
+      "tamanho_bytes": 4245447,
+      "fragmentos": 13,
+      "sha256": "9add6bb73af7107a81d453d0bba61799d141d44e987070614306e365237e45ed",
+      "git_blob_sha1": "10d7df9f4eb006c23d0d07c0d14f279cfee89963"
+    },
+    {
+      "pagina": "10A",
+      "aprovacao_visual": "aprovada",
+      "arquivo_original": "a_highly_detailed_comic_page_in_portuguese_cinema.png",
+      "arquivo_destino": "assets/capitulo_III/aprovadas/pagina_10A.png",
+      "tamanho_bytes": 3621494,
+      "fragmentos": 11,
+      "sha256": "d5f19d65c7226746ddca5712472d59cadff926cd66ce6a9d738bfbf3d4ff638f",
+      "git_blob_sha1": "940e1fa8bcca8d1c3f7a69998888d576f0dc628a"
+    }
+  ]
+}
