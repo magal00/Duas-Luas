@@ -37,3 +37,7 @@ Foi preparada na mesma data, em documento editável, com o nome
 e em texto
 `Registro_Dialogos_Aprovados_Capitulo_III_2026-10-28.md`.
 Esses documentos precisam ser preservados como cópias do projeto. **Este índice não afirma que tais arquivos estejam anexados a este repositório.**
+
+## Aprovação visual posterior — 27 de novembro de 2026
+- **Página 10A/20 — O outro lado da montanha (Rota A)**: primeira versão da ilustração **APROVADA** pelo pai em conversa. Preservar a imagem original, sem alterações. Referência da geração: `6fa3dc2e-1a3d-4f42-b7d6-1c2c90c8089d`; nome de arquivo na conversa: `a_highly_detailed_comic_page_in_portuguese_cinema.png`.
+- A segunda versão da 10A não foi aprovada. Este registro trata **apenas da imagem 10A**, não da 11 ou 12B.
