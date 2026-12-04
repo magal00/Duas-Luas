@@ -6,19 +6,28 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'preflight (sem custo), pilot (API, até 12 gerações)'
+        description: 'preflight (sem API), pilot (API, até 12 gerações), batch (após homologação)'
         type: choice
-        options: [preflight, pilot]
+        options: [preflight, pilot, batch]
         default: preflight
+      checkpoint_run:
+        description: 'ID da execução anterior para retomar (opcional no piloto; obrigatório no batch)'
+        type: string
+        required: false
+      scale_approved:
+        description: 'Confirmo homologação artística do piloto e autorizo escala e custos'
+        type: boolean
+        default: false
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: motor-ilustracao
   cancel-in-progress: false
 jobs:
   motor:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 350
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       IMAGE_MODEL: ${{ vars.IMAGE_MODEL || 'gpt-image-2.5-sunburst' }}
@@ -30,9 +39,25 @@ jobs:
           node-version: '22'
       - run: node --check scripts/motor_ilustracao/runner.mjs
       - run: node scripts/motor_ilustracao/cli.mjs test
+      - run: node --test scripts/motor_ilustracao/executor.test.mjs
       - run: node scripts/motor_ilustracao/runner.mjs preflight
+      - if: github.event_name == 'workflow_dispatch' && inputs.mode != 'preflight' && inputs.checkpoint_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.checkpoint_run }}
+          name: motor-previews-${{ inputs.checkpoint_run }}
+          path: motor-output/
       - if: github.event_name == 'workflow_dispatch' && inputs.mode == 'pilot'
         run: node scripts/motor_ilustracao/runner.mjs pilot
+      - if: github.event_name == 'workflow_dispatch' && inputs.mode == 'batch'
+        env:
+          CHECKPOINT: ${{ inputs.checkpoint_run }}
+          SCALE: ${{ inputs.scale_approved }}
+        run: |
+          test -n "$CHECKPOINT"
+          test "$SCALE" = "true"
+          MOTOR_SCALE_APPROVED=yes node scripts/motor_ilustracao/runner.mjs batch
       - if: always()
         uses: actions/upload-artifact@v4
         with:

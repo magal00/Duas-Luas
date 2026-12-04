@@ -1,0 +1,23 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {deflateSync} from "node:zlib";
+import {crc32,inspectPNG} from "./integrity.mjs";
+import {verifyCheckpoint} from "./checkpoint.mjs";
+const chunk=(t,p)=>{const b=Buffer.alloc(12+p.length);b.writeUInt32BE(p.length);b.write(t,4);p.copy(b,8);b.writeUInt32BE(crc32(b.subarray(4,-4)),b.length-4);return b;};
+function png(raw=Buffer.from([0,0,0,0,0,0,0,0])){const h=Buffer.alloc(13);h.writeUInt32BE(1);h.writeUInt32BE(2,4);h[8]=8;h[9]=2;return Buffer.concat([Buffer.from("89504e470d0a1a0a","hex"),chunk("IHDR",h),chunk("IDAT",deflateSync(raw)),chunk("IEND",Buffer.alloc(0))]);}
+test("PNG válido, dimensões e SHA",()=>{const p=inspectPNG(png());assert.equal(p.width,1);assert.equal(p.height,2);assert.match(p.sha256,/^[a-f0-9]{64}$/);});
+test("PNG truncado",()=>assert.throws(()=>inspectPNG(png().subarray(0,-1))));
+test("CRC detecta corrupção interna",()=>{const p=png();p[45]^=1;assert.throws(()=>inspectPNG(p),/CRC/);});
+test("Fluxo descomprimido incompleto",()=>assert.throws(()=>inspectPNG(png(Buffer.from([0,0,0])))));
+test("Filtro de linha inválido",()=>assert.throws(()=>inspectPNG(png(Buffer.from([5,0,0,0,0,0,0,0]))),/Filtro/));
+test("Rejeita bytes extras",()=>assert.throws(()=>inspectPNG(Buffer.concat([png(),Buffer.from([0])]))));
+const meta=inspectPNG(png()), expected={id:"06B",attempt:1,sourceHash:"s",profileHash:"p"};
+const result={status:"PENDENTE",publishable:false};
+const record={...expected,evidence:{file:meta},result};
+const audit=()=>result;
+test("Retomada de checkpoint íntegro",()=>assert.deepEqual(verifyCheckpoint(record,expected,meta,audit),result));
+test("Recusa troca do PNG",()=>assert.throws(()=>verifyCheckpoint(record,expected,{...meta,sha256:"outro"},audit)));
+test("Recusa mudança de referências, modelo ou bounds",()=>assert.throws(()=>verifyCheckpoint(record,{...expected,profileHash:"outro"},meta,audit)));
+test("Recusa mudança de roteiro",()=>assert.throws(()=>verifyCheckpoint(record,{...expected,sourceHash:"outro"},meta,audit)));
+test("Recusa resultado de auditoria adulterado",()=>assert.throws(()=>verifyCheckpoint({...record,result:{status:"VALIDACAO_TECNICA",publishable:true}},expected,meta,audit)));
+test("Recusa ID ou versão diferente",()=>assert.throws(()=>verifyCheckpoint(record,{...expected,attempt:2},meta,audit)));

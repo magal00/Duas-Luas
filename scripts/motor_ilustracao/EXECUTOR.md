@@ -12,3 +12,10 @@ A configuração adiciona um executor Node 22 sem dependências externas. API de
 
 ## Limitações
 Ainda não calibrado com positivos/negativos em pixels reais por auditor independente. A etapa contextual verifica aparência e continuidade, não garante ausência de falhas. Checkpoints locais e artefatos não equivalem a retomada automática entre runs. Não há publicação em aprovadas nem escala disparada automaticamente. O procedimento humano de aprovação permanece.
+
+## Incremento v0.3 experimental — integridade e retomada
+- Verificação real da estrutura PNG, CRC dos chunks, fluxo descomprimido, dimensões e filtros de linha (não é renderização visual). Testes com PNGs sintéticos, incluindo corrupção intencional.
+- Checkpoint vinculado a roteiro, parâmetros, modelos, versão do executor e hashes das referências. Reexecuta a validação lógica sobre a evidência; não substitui auditor visual. Uma alteração invalida os checkpoints anteriores por segurança; preserve-os como histórico e use nova pasta para recalibrar.
+- Workflow aceita `checkpoint_run` para recuperar o artefato de execução anterior. `batch` exige o ID da execução anterior, confirmação explícita `scale_approved`, e quatro pilotos tecnicamente válidos no artefato. O usuário ainda precisa homologar artisticamente antes de marcar a confirmação. Nenhum push dispara chamada paga.
+- Saída de prévias ainda é artefato temporário do GitHub Actions (30 dias). Não escreve na pasta de aprovadas. O teste de retomada entre runs reais e geração/auditoria com API segue pendente. Limite de três tentativas por página; timeout do workflow pode interromper a escala e exigir retomada.
+- Executar `node --test scripts/motor_ilustracao/executor.test.mjs`. A checagem da credencial permanece sem custo e não revela seu valor.
