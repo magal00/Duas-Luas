@@ -1,0 +1,31 @@
+---
+name: duas-luas-ilustracao
+description: Produzir e revisar uma página por vez da revista Capítulo III — Os Rastros da Queda, fiel ao roteiro aprovado; preservar variantes de rotas e aprovações.
+---
+
+# Duas Luas — produção e revisão de páginas
+
+## Referências obrigatórias
+1. Leia `references/dialogos_aprovados.md` como fonte de falas literalmente aprovadas. Nunca mudar, cortar, inverter ou acrescentar falas por conta própria.
+2. Leia `references/direcao_visual.md` e o guia `docs/guia_producao_artes_e_revista.md` na raiz do repositório.
+3. Consulte `docs/imagens_aprovadas_capitulo_III.json` e os arquivos reais de `assets/capitulo_III/aprovadas/`. O registro histórico `controle_paginas.json` do ZIP pode estar desatualizado: o GitHub comprova aprovação das páginas 01–05 e 10A.
+4. Consulte `docs/biblia_universo_e_historia.md` para continuidade e limites de revelação.
+
+## Mapeamento
+- 01–05: páginas comuns e aprovadas;
+- 06A–10A: rota A — Passagem Fria; 06B–10B: rota B — Terras de Cinza;
+- 11–13: páginas comuns, com convergência na 11;
+- 14A/14B: alternativas de combate, NÃO prolongamentos das rotas A/B;
+- 15–20: páginas comuns. Todas as variantes devem manter seu ID exato no arquivo e na imagem.
+
+## Fluxo
+1. Ao receber um ID, verifique o roteiro e extraia **todas** as falas da página escolhida. Não presumir que a página seguinte é a variante de outra rota.
+2. Prepare uma imagem por geração, em formato vertical, pintura realista cinematográfica, com enquadramentos variados e balões em português. Use a referência visual aprovada sem substituir originais.
+3. Não mostrar a fera antes da página 12, fragmentos metálicos antes da 17 ou a grande estrutura antes da 19. Não revelar que a estrutura é uma nave no Capítulo III.
+4. Quando falas embutidas na imagem estiverem erradas, gerar arte sem texto e aplicar balões com texto editável e conferido. Nunca omitir ou alterar falas para caber.
+5. Validar título, ID, rota, falas, ordem, cena e visual; em caso de erro bloquear o avanço.
+6. A imagem gerada é prévia: somente aprovação explícita do autor a torna aprovada. Não sobrescrever `assets/capitulo_III/aprovadas/`.
+7. Salvar arquivos com nomes como `cap03_pagina_06B_v01.png`, mantendo o original e o histórico das versões. Publicar no GitHub e no PDF final apenas após validar o arquivo e o status.
+
+## Limites técnicos
+A skill é um procedimento, não uma ferramenta de geração. Para criar imagens o Codex precisa de uma ferramenta de imagem efetivamente conectada. Não simular geração, revisão ou publicação. O pipeline automatizado deve parar se houver falha; não prometer ausência absoluta de erros nem aprovação implícita.
