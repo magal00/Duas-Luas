@@ -1,0 +1,42 @@
+name: Motor de ilustração — testes e piloto
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/motor_ilustracao/**', '.github/workflows/motor-ilustracao.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'preflight (sem custo), pilot (API, até 12 gerações)'
+        type: choice
+        options: [preflight, pilot]
+        default: preflight
+permissions:
+  contents: read
+concurrency:
+  group: motor-ilustracao
+  cancel-in-progress: false
+jobs:
+  motor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      IMAGE_MODEL: ${{ vars.IMAGE_MODEL || 'gpt-image-2.5-sunburst' }}
+      VISION_MODEL: ${{ vars.VISION_MODEL || 'gpt-6.2-astra' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/motor_ilustracao/runner.mjs
+      - run: node scripts/motor_ilustracao/cli.mjs test
+      - run: node scripts/motor_ilustracao/runner.mjs preflight
+      - if: github.event_name == 'workflow_dispatch' && inputs.mode == 'pilot'
+        run: node scripts/motor_ilustracao/runner.mjs pilot
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: motor-previews-${{ github.run_id }}
+          path: motor-output/
+          if-no-files-found: ignore
+          retention-days: 30

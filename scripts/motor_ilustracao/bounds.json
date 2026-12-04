@@ -1,0 +1,32 @@
+{
+  "version": "0.2-experimental",
+  "maxAttempts": 3,
+  "lower": {
+    "dialogue": "literal 100%",
+    "speaker": "correto 100%",
+    "orientation": "vertical",
+    "visual": "identidade, equipamentos e paleta por referência",
+    "typography": "serifada itálica e pergaminhos coerentes",
+    "layout": "quadro panorâmico e balões legíveis"
+  },
+  "upper": {
+    "variation": [
+      "expressão",
+      "pose",
+      "enquadramento",
+      "iluminação",
+      "sujeira coerente"
+    ],
+    "panels": "6–8 como ponto de partida flexível",
+    "aspect": "2:3 como meta"
+  },
+  "zero": [
+    "alterações do roteiro",
+    "magia ativa",
+    "fera antes da 12",
+    "fragmento antes da 17",
+    "estrutura antes da 19",
+    "interior da nave",
+    "sobrescrever artes aprovadas"
+  ]
+}
