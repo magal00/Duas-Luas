@@ -41,3 +41,8 @@ Esses documentos precisam ser preservados como cópias do projeto. **Este índic
 ## Aprovação visual posterior — 27 de novembro de 2026
 - **Página 10A/20 — O outro lado da montanha (Rota A)**: primeira versão da ilustração **APROVADA** pelo pai em conversa. Preservar a imagem original, sem alterações. Referência da geração: `6fa3dc2e-1a3d-4f42-b7d6-1c2c90c8089d`; nome de arquivo na conversa: `a_highly_detailed_comic_page_in_portuguese_cinema.png`.
 - A segunda versão da 10A não foi aprovada. Este registro trata **apenas da imagem 10A**, não da 11 ou 12B.
+
+## Aprovação visual posterior — 4 de dezembro de 2026
+- **Página 06A/20 — O vento das montanhas (Rota A), versão 02: APROVADA** expressamente pelo autor nesta conversa: “Aprovo a versão 02 da página 06A. Registre a aprovação e atualize o GitHub.”
+- Arquivo exato: `C03_P06A_v02_PREVIA_CORRIGIDA.png` (PNG, 1199 × 1312, 3260484 bytes), SHA-256 `1a30d2a38f3f050d06ab24676ba4899ae7ab202e1764206db4c116c5e3cbf81e`.
+- Publicação binária pendente; não confundir aprovação com arquivamento. Preservar a versão aprovada; não regenerar. Consulte [registro PDCA](capitulo_III/pdca_06A_v02_aprovacao_2026-12-04.md).

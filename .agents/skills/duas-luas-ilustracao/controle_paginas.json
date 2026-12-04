@@ -38,8 +38,11 @@
     {
       "id": "06A",
       "texto": "aprovado",
-      "imagem": "gerada",
-      "observacao": "Prévia histórica, sem aprovação explícita"
+      "imagem": "aprovada_pendente_publicacao",
+      "observacao": "Versão 02 aprovada expressamente pelo autor em 04/12/2026; PNG verificado localmente; publicação binária pendente. Não regenerar nem modificar.",
+      "versao": "02",
+      "sha256_aprovado": "1a30d2a38f3f050d06ab24676ba4899ae7ab202e1764206db4c116c5e3cbf81e",
+      "registro_pdca": "docs/capitulo_III/pdca_06A_v02_aprovacao_2026-12-04.md"
     },
     {
       "id": "06B",

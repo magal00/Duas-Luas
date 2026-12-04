@@ -64,13 +64,25 @@
     {
       "id": "06A",
       "ramo": "passagem_fria",
-      "estado_visual": "auditar_arquivo_historico",
+      "estado_visual": "aprovada_pendente_publicacao",
       "fonte_texto": ".agents/skills/duas-luas-ilustracao/references/dialogos_aprovados.md",
       "arquivo_aprovado": null,
-      "checagem_id": null,
-      "checagem_falas": null,
-      "checagem_visual": null,
-      "aprovacao_autor": null
+      "checagem_id": "conferida",
+      "checagem_falas": "9 de 9; locutores corrigidos na v02",
+      "checagem_visual": "aprovada pelo autor; comparacao direta com seis PNGs historicos nao certificada",
+      "aprovacao_autor": "explicita_em_conversa_2026-12-04",
+      "versao_aprovada": "02",
+      "arquivo_local_aprovado": "C03_P06A_v02_PREVIA_CORRIGIDA.png",
+      "sha256_aprovado": "1a30d2a38f3f050d06ab24676ba4899ae7ab202e1764206db4c116c5e3cbf81e",
+      "git_blob_sha1_esperado": "65437151d3f7865b1fb0ebd62a09d8957e4fb2de",
+      "tamanho_bytes": 3260484,
+      "dimensoes_px": [
+        1199,
+        1312
+      ],
+      "destino_publicacao": "assets/capitulo_III/aprovadas/pagina_06A.png",
+      "estado_publicacao": "pendente_transferencia_binaria",
+      "registro_pdca": "docs/capitulo_III/pdca_06A_v02_aprovacao_2026-12-04.md"
     },
     {
       "id": "06B",
