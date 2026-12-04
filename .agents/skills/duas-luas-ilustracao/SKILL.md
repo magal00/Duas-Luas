@@ -6,7 +6,7 @@ description: Produzir e revisar uma página por vez da revista Capítulo III —
 # Duas Luas — produção e revisão de páginas
 
 ## Referências obrigatórias
-1. Leia `references/dialogos_aprovados.md` como fonte de falas literalmente aprovadas. Nunca mudar, cortar, inverter ou acrescentar falas por conta própria.
+1. Leia `docs/capitulo_III/roteiro_editorial_aprovado_2026-12-04.md` (caminho na raiz do repositório) como versão editorial aprovada mais recente. O arquivo `references/dialogos_aprovados.md` é a versão histórica de 28/10/2026 e deve permanecer intacto. Não alterar falas aprovadas por conta própria. Antes de publicar uma arte existente, conferir os balões contra a revisão, sobretudo página 02; diferenças exigem correção visual aprovada, sem sobrescrever o original.
 2. Leia `references/direcao_visual.md` e o guia `docs/guia_producao_artes_e_revista.md` na raiz do repositório.
 3. Consulte `docs/imagens_aprovadas_capitulo_III.json` e os arquivos reais de `assets/capitulo_III/aprovadas/`. O registro histórico `controle_paginas.json` do ZIP pode estar desatualizado: o GitHub comprova aprovação das páginas 01–05 e 10A.
 4. Consulte `docs/biblia_universo_e_historia.md` para continuidade e limites de revelação.
