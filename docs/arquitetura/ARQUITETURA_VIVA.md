@@ -33,3 +33,6 @@ A cada decisão de arquitetura:
 
 ## Caminho de volta
 Histórico completo: página **History** deste arquivo e commits do GitHub. Marco inicial de recuperação desta conversa: branch `checkpoint/arquitetura-pdca-2026-12-04` (referência criada antes deste registro). O checkpoint é acessório; o principal é a sequência de nós de decisão.
+
+## Centro de governança e propagação de decisões (DEC-006)
+**Entrada principal de mudanças:** [`CENTRO_DE_GOVERNANCA.md`](CENTRO_DE_GOVERNANCA.md). **Histórico de escolhas:** [`ARVORE_DE_DECISOES.md`](ARVORE_DE_DECISOES.md). Uma decisão aprovada não fica isolada: é classificada, tem impacto analisado, gera modificações nos destinos pertinentes (direção artística, skill, roteiro, PDCA, artefatos), e passa por verificação antes de ser considerada implementada. Não há propagação automática homologada: esta é a regra de governança para execução por agentes. Nunca alterar fatos canônicos nem imagens aprovadas sem autorização específica.
