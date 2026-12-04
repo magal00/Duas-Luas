@@ -36,3 +36,38 @@ Histórico completo: página **History** deste arquivo e commits do GitHub. Marc
 
 ## Centro de governança e propagação de decisões (DEC-006)
 **Entrada principal de mudanças:** [`CENTRO_DE_GOVERNANCA.md`](CENTRO_DE_GOVERNANCA.md). **Histórico de escolhas:** [`ARVORE_DE_DECISOES.md`](ARVORE_DE_DECISOES.md). Uma decisão aprovada não fica isolada: é classificada, tem impacto analisado, gera modificações nos destinos pertinentes (direção artística, skill, roteiro, PDCA, artefatos), e passa por verificação antes de ser considerada implementada. Não há propagação automática homologada: esta é a regra de governança para execução por agentes. Nunca alterar fatos canônicos nem imagens aprovadas sem autorização específica.
+
+## Documento-mestre: objetivo, sistema e definição de pronto (DEC-007)
+**Objetivo final:** entregar o Capítulo III — *Os Rastros da Queda* como uma revista interativa e ilustrada, com **20 posições de página por percurso e 26 artes distintas no catálogo**, preservando as bifurcações 06A–10A / 06B–10B e a escolha 14A/14B. Manter os diálogos do roteiro editorial versionado, unidade visual com as **seis artes aprovadas** (01–05 e 10A), continuidade com a Bíblia e experiência de jogabilidade/decisões. Guardar no GitHub os originais, prompts, estados, aprovações, versões e evidências de qualidade, de modo que o projeto possa ser retomado em outras ferramentas.
+
+### Entradas obrigatórias e contratos
+- **Cânone:** documentos oficiais e `docs/biblia_universo_e_historia.md` como índice interpretativo, não substituto das fontes.
+- **Texto literal:** `docs/capitulo_III/roteiro_editorial_aprovado_2026-12-04.md`; conferir compatibilidade com PNGs já aprovados, principalmente a página 02. Narração e texto de balões são camadas distintas.
+- **Referência visual:** PNGs aprovados no manifesto `docs/imagens_aprovadas_capitulo_III.json`, somente quando acessíveis e inspecionados; não inventar características visuais ausentes.
+- **Direção de arte:** `.agents/skills/duas-luas-ilustracao/references/direcao_visual.md`; compilar por página os parâmetros CHÃO (elementos que precisam estar), TETO (limite de elementos secundários) e ZERO (bloqueios canônicos). Ajustam prompts e critérios verificáveis, não probabilidades internas garantidas.
+- **Jogabilidade:** as duas rotas de exploração convergem na 11; as opções da 14 são alternativas de ação, não continuação das rotas. Preservar escolhas, transições, avanço e retorno apropriados sem substituir interfaces previamente aprovadas por formatos não autorizados.
+
+### Componentes / papéis lógicos (não presumir agentes executáveis)
+1. **Orquestrador:** lê ID e versão da página, consulta árvore de decisões e aponta arquivos de origem, estado e próximos portões; pode ser ChatGPT, Gemini, Codex ou agente compatível.
+2. **Guardião do cânone:** separa fatos conhecidos, propostas, bastidores e elementos ainda não revelados; aponta lacunas sem inventar fatos.
+3. **Compilador artístico:** monta briefing por página e restrições CHÃO/TETO/ZERO com referências e evidências.
+4. **Gerador/diagramador:** cria uma arte-base por chamada quando houver motor disponível, adiciona textos em camada editável e guarda a prévia com ID e versão.
+5. **Auditor PDCA:** executa C1–C6: arquivo, texto literal, visual, continuidade, aprovação humana e publicação; não aprova visual automaticamente.
+6. **Publicador:** somente após aprovação expressa, guarda arquivos, registra manifesto, hashes e links. Publicação e PDF finais exigem todas as páginas pertinentes verificadas.
+Estes são **papéis funcionais**, não comprovação de seis agentes implantados. A integração automatizada permanece pendente.
+
+### Fluxo de produção e prova
+`ID → fontes canônicas + roteiro + artes aprovadas → ficha da página → prompt versionado → prévia de imagem → balões conferidos → CHECK C1–C4 → aprovação expressa C5 → gravação no GitHub + hash + leitura de retorno C6 → catálogo e sequência interativa/PDF → PDCA de melhoria`.
+Erros de execução geram correção de prévia; lacunas de mundo produzem proposta de aprofundamento, nunca alteração automática do cânone. Cada nova decisão de arquitetura deve gerar nó DEC-### e análise de impacto no Centro de Governança.
+
+### Critérios de aceitação do projeto
+- **26/26 variantes catalogadas**, IDs corretos e 20 posições coerentes em cada percurso, sem duplicar indevidamente as variantes.
+- **100% do texto conferido**, falas e narrador nos lugares corretos, sem troca de locutor, cortes ou invenções.
+- **Zero violações canônicas ou revelações antecipadas** e continuidade consistente de personagens, cavalos, equipamentos e ambientes.
+- **26 artes aprovadas expressamente** para considerar o catálogo completo; nenhuma prévia substitui aprovação.
+- **Jogabilidade comprovada** por teste das duas rotas e das escolhas da 14, incluindo convergência na 11 e sequência até a página 20.
+- **Rastreabilidade:** para cada arte, identificação, versão, prompt, arquivo real, hash verificável, decisão de aprovação e link GitHub; recuperação em outro ambiente testada.
+- **Teste de portabilidade:** novo executor lê a documentação e realiza ao menos uma geração piloto com conferência PDCA sem depender deste histórico de chat.
+
+### Próximo marco prioritário: homologação técnica M1
+Usar a **página 06B** como piloto, pois não possui arte aprovada: elaborar ficha baseada no cânone e nas artes de referência; executar uma geração, checar C1–C4 e apresentar prévia para aprovação C5; só então publicar e verificar retorno C6. Fazer teste de navegação A/B e 14A/14B em ambiente suportado. Ainda **não homologado**: a execução bem-sucedida anterior no GitHub foi de arquivamento, não de produção fim a fim.
