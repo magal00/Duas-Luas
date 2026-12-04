@@ -1,0 +1,165 @@
+{
+  "projeto": "O Mundo das Duas Luas",
+  "capitulo": "III — Os Rastros da Queda",
+  "roteiro_data": "2026-10-28",
+  "atualizado_em": "2026-12-04",
+  "nota": "Status visual consolidado do GitHub; gerada só comprova prévia histórica e não aprovação; não sobrescrever arquivos aprovados.",
+  "paginas": [
+    {
+      "id": "01",
+      "texto": "aprovado",
+      "imagem": "aprovada",
+      "observacao": "Aprovação explícita registrada; PNG arquivado no GitHub"
+    },
+    {
+      "id": "02",
+      "texto": "aprovado",
+      "imagem": "aprovada",
+      "observacao": "Aprovação explícita registrada; PNG arquivado no GitHub"
+    },
+    {
+      "id": "03",
+      "texto": "aprovado",
+      "imagem": "aprovada",
+      "observacao": "Aprovação explícita registrada; PNG arquivado no GitHub"
+    },
+    {
+      "id": "04",
+      "texto": "aprovado",
+      "imagem": "aprovada",
+      "observacao": "Aprovação explícita registrada; PNG arquivado no GitHub"
+    },
+    {
+      "id": "05",
+      "texto": "aprovado",
+      "imagem": "aprovada",
+      "observacao": "Aprovação explícita registrada; PNG arquivado no GitHub"
+    },
+    {
+      "id": "06A",
+      "texto": "aprovado",
+      "imagem": "gerada",
+      "observacao": "Prévia histórica, sem aprovação explícita"
+    },
+    {
+      "id": "06B",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "07A",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "07B",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "08A",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "08B",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "09A",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "09B",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "10A",
+      "texto": "aprovado",
+      "imagem": "aprovada",
+      "observacao": "Aprovação explícita registrada; PNG arquivado no GitHub"
+    },
+    {
+      "id": "10B",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "11",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "12",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "13",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "14A",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "14B",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "15",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "16",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "17",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "18",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "19",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    },
+    {
+      "id": "20",
+      "texto": "aprovado",
+      "imagem": "pendente",
+      "observacao": "Verificar imagens históricas antes de afirmar não gerada"
+    }
+  ]
+}
