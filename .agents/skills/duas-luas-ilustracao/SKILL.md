@@ -20,7 +20,7 @@ description: Produzir e revisar uma página por vez da revista Capítulo III —
 
 ## Fluxo
 1. Ao receber um ID, verifique o roteiro e extraia **todas** as falas da página escolhida. Não presumir que a página seguinte é a variante de outra rota.
-2. Prepare uma imagem por geração, em formato vertical, pintura realista cinematográfica, com enquadramentos variados e balões em português. Use a referência visual aprovada sem substituir originais.
+2. Antes da geração, compile a ficha ALTA/BAIXA/ZERO por página segundo a seção **Parâmetros derivados do cânone** em `references/direcao_visual.md`: ALTA reforça o que deve prevalecer, BAIXA reduz motivos secundários e ZERO bloqueia contradições canônicas. Cite o trecho do roteiro/Bíblia que sustenta cada restrição. Estas faixas não são probabilidades numéricas garantidas. Prepare uma imagem por geração, vertical e cinematográfica, com enquadramentos variados e balões em português. Use referências aprovadas sem substituir originais.
 3. Não mostrar a fera antes da página 12, fragmentos metálicos antes da 17 ou a grande estrutura antes da 19. Não revelar que a estrutura é uma nave no Capítulo III.
 4. Quando falas embutidas na imagem estiverem erradas, gerar arte sem texto e aplicar balões com texto editável e conferido. Nunca omitir ou alterar falas para caber.
 5. Validar título, ID, rota, falas, ordem, cena e visual; em caso de erro bloquear o avanço.
