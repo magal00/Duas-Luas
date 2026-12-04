@@ -1,0 +1,87 @@
+{
+  "id": "06B",
+  "title": "Entre árvores queimadas",
+  "dialogue": [
+    {
+      "n": 1,
+      "speaker": "Mago",
+      "text": "Esta floresta sempre foi assim?"
+    },
+    {
+      "n": 2,
+      "speaker": "Anão",
+      "text": "Não. Na última vez em que passei por aqui, havia pinheiros tão altos que mal se enxergava o céu."
+    },
+    {
+      "n": 3,
+      "speaker": "Mago",
+      "text": "O que aconteceu com eles?"
+    },
+    {
+      "n": 4,
+      "speaker": "Anão",
+      "text": "Se eu soubesse, não estaríamos vindo descobrir."
+    },
+    {
+      "n": 5,
+      "speaker": "Mago",
+      "text": "Pode ter sido um incêndio."
+    },
+    {
+      "n": 6,
+      "speaker": "Anão",
+      "text": "Um incêndio não arranca árvores pela raiz."
+    },
+    {
+      "n": 7,
+      "speaker": "Mago",
+      "text": "Você tem razão. Parece que alguma coisa passou por aqui."
+    },
+    {
+      "n": 8,
+      "speaker": "Anão",
+      "text": "Alguma coisa grande."
+    },
+    {
+      "n": 9,
+      "speaker": "Mago",
+      "text": "Muito grande."
+    },
+    {
+      "n": 10,
+      "speaker": "Anão",
+      "text": "Está tentando me assustar?"
+    },
+    {
+      "n": 11,
+      "speaker": "Mago",
+      "text": "Não. Estou começando a ficar assustado também."
+    },
+    {
+      "n": 12,
+      "speaker": "Anão",
+      "text": "Vamos com cuidado. Não gosto de lugares onde até as árvores parecem ter tentado fugir."
+    }
+  ],
+  "effects": [],
+  "file": {
+    "name": "o_mundo_das_duas_luas_terras_de_cinza.png",
+    "format": "PNG",
+    "width": 1024,
+    "height": 1536,
+    "integrity": true,
+    "sha256": "9d8c0e9549890624931a1b5fa0c1e3f8f6bbfe06607b8b2059f422535bc5bbd9"
+  },
+  "visual": {
+    "magicInactive": true,
+    "noPrematureReveal": true,
+    "identity": null,
+    "equipment": null,
+    "layout": true,
+    "typography": false,
+    "balloonLegibility": true
+  },
+  "independentVisualAudit": false,
+  "historicalReferencesVerified": false,
+  "source": "Inspeção visual assistida registrada no PDCA anterior; não é OCR nem auditor independente. Metadados do arquivo conferidos localmente nesta rodada."
+}

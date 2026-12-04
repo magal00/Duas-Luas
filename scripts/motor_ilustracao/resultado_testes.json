@@ -1,0 +1,130 @@
+{
+  "results": [
+    {
+      "name": "26 IDs únicos",
+      "pass": true
+    },
+    {
+      "name": "7 aprovadas protegidas incluindo 06A",
+      "pass": true
+    },
+    {
+      "name": "19 pendentes; 6 arquivadas",
+      "pass": true
+    },
+    {
+      "name": "12 falas 06B",
+      "pass": true
+    },
+    {
+      "name": "Revisão dezembro página 02",
+      "pass": true
+    },
+    {
+      "name": "Efeitos página 20",
+      "pass": true
+    },
+    {
+      "name": "Piloto atual detecta tipografia",
+      "pass": true
+    },
+    {
+      "name": "Rejeita locutores invertidos",
+      "pass": true
+    },
+    {
+      "name": "Rejeita palavra defeituosa",
+      "pass": true
+    },
+    {
+      "name": "Rejeita horizontal",
+      "pass": true
+    },
+    {
+      "name": "Rejeita omissão",
+      "pass": true
+    },
+    {
+      "name": "Rejeita rota errada",
+      "pass": true
+    },
+    {
+      "name": "Rejeita ordem errada",
+      "pass": true
+    },
+    {
+      "name": "Rejeita spoiler",
+      "pass": true
+    },
+    {
+      "name": "Não libera auditoria incompleta",
+      "pass": true
+    },
+    {
+      "name": "Validação técnica não aprova/publica",
+      "pass": true
+    }
+  ],
+  "plan": {
+    "total": 26,
+    "protectedIds": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06A",
+      "10A"
+    ],
+    "archived": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "10A"
+    ],
+    "queue": [
+      "06B",
+      "07A",
+      "07B",
+      "08A",
+      "08B",
+      "09A",
+      "09B",
+      "10B",
+      "11",
+      "12",
+      "13",
+      "14A",
+      "14B",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "pilot": [
+      "06B",
+      "07A",
+      "07B",
+      "08B"
+    ]
+  },
+  "actual": {
+    "id": "06B",
+    "failures": [
+      "VISUAL_typography"
+    ],
+    "pending": [
+      "VISUAL_identity",
+      "VISUAL_equipment",
+      "INDEPENDENT_AUDIT",
+      "HISTORICAL_REFERENCES"
+    ],
+    "status": "CORRIGIR",
+    "authorApproved": false,
+    "publishable": false
+  }
+}
