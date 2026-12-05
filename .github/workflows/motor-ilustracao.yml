@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.DUAS_LUAS }}
       IMAGE_MODEL: ${{ vars.IMAGE_MODEL || 'gpt-image-2.5-sunburst' }}
       VISION_MODEL: ${{ vars.VISION_MODEL || 'gpt-6.2-astra' }}
     steps:
@@ -49,7 +49,7 @@ jobs:
           name: motor-previews-${{ inputs.checkpoint_run }}
           path: motor-output/
       - name: Testar credencial e modelos sem gerar
-        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Inicia teste controlado 06B com credencial configurada pelo autor' && github.run_attempt == 1
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Corrige nome do secret DUAS_LUAS e executa piloto controlado 06B' && github.run_attempt == 1
         run: |
           node --input-type=module <<'JS'
           if (!process.env.OPENAI_API_KEY) throw Error("OPENAI_API_KEY ausente");
@@ -60,7 +60,7 @@ jobs:
           }
           JS
       - name: Piloto real limitado a uma tentativa
-        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Inicia teste controlado 06B com credencial configurada pelo autor' && github.run_attempt == 1
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Corrige nome do secret DUAS_LUAS e executa piloto controlado 06B' && github.run_attempt == 1
         run: node scripts/motor_ilustracao/runner.mjs smoke
       - if: github.event_name == 'workflow_dispatch' && inputs.mode == 'pilot'
         run: node scripts/motor_ilustracao/runner.mjs pilot
