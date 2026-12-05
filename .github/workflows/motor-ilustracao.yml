@@ -39,7 +39,7 @@ jobs:
           node-version: '22'
       - run: node --check scripts/motor_ilustracao/runner.mjs
       - run: node scripts/motor_ilustracao/cli.mjs test
-      - run: node --test scripts/motor_ilustracao/executor.test.mjs
+      - run: node --test scripts/motor_ilustracao/executor.test.mjs scripts/motor_ilustracao/api-diagnostic.test.mjs
       - run: node scripts/motor_ilustracao/runner.mjs preflight
       - if: github.event_name == 'workflow_dispatch' && inputs.mode != 'preflight' && inputs.checkpoint_run != ''
         uses: actions/download-artifact@v4
@@ -49,7 +49,7 @@ jobs:
           name: motor-previews-${{ inputs.checkpoint_run }}
           path: motor-output/
       - name: Testar credencial e modelos sem gerar
-        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Corrige nome do secret DUAS_LUAS e executa piloto controlado 06B' && github.run_attempt == 1
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Diagnostica erro 429 com uma tentativa controlada 06B' && github.run_attempt == 1
         run: |
           node --input-type=module <<'JS'
           if (!process.env.OPENAI_API_KEY) throw Error("OPENAI_API_KEY ausente");
@@ -60,7 +60,7 @@ jobs:
           }
           JS
       - name: Piloto real limitado a uma tentativa
-        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Corrige nome do secret DUAS_LUAS e executa piloto controlado 06B' && github.run_attempt == 1
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'smoke' || github.event_name == 'push' && github.event.head_commit.message == 'Diagnostica erro 429 com uma tentativa controlada 06B' && github.run_attempt == 1
         run: node scripts/motor_ilustracao/runner.mjs smoke
       - if: github.event_name == 'workflow_dispatch' && inputs.mode == 'pilot'
         run: node scripts/motor_ilustracao/runner.mjs pilot
