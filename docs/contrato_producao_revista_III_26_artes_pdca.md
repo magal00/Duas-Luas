@@ -4,7 +4,7 @@
 ## Objetivo definitivo
 Um único comando editorial — **“gerar as imagens”** — inicia a esteira **sequencial e supervisionada**, produzindo **uma imagem grande por chamada de geração**, com **arte de revista** (não apenas conceito), diálogo literal da página, identificação inequívoca da variante, ciclos PDCA de conferência, preservação dos arquivos originais e publicação no GitHub. Não prometer autonomia ininterrupta quando o ambiente de execução não suporta encadeamento, persistência ou ferramenta de imagem.
 
-## Contagem conferida no roteiro aprovado de 28/10/2026
+## Contagem conferida nas versões de outubro e dezembro de 2026 (mesmos 26 IDs)
 - 01–05: cinco artes comuns.
 - 06A–10A: cinco artes da **rota A — Passagem Fria**.
 - 06B–10B: cinco artes da **rota B — Terras de Cinza**.
@@ -25,7 +25,7 @@ Quatro percursos: Passagem Fria + resistir; Passagem Fria + desviar; Terras de C
 | Fera: desviar | 14B | Ação B | 15 |
 | Conclusão | 15 16 17 18 19 20 | Comum | Final da revista |
 
-**Fontes exatas:** `.agents/skills/duas-luas-ilustracao/references/dialogos_aprovados.md`; `references/direcao_visual.md`; Bíblia e guia em `docs/`. Jamais reconstruir diálogo a partir de resumo.
+**Fonte única vigente das falas:** `docs/capitulo_III/roteiro_editorial_aprovado_2026-12-04.md`. A versão `.agents/skills/duas-luas-ilustracao/references/dialogos_aprovados.md` é histórica. **Demais fontes:** `references/direcao_visual.md`; Bíblia e guia em `docs/`. Jamais reconstruir diálogo a partir de resumo.
 
 ## Protocolo de produção (PDCA dentro de cada página)
 **P (pré-voo):** extrair página pelo ID exato, contar todas as falas e efeitos, validar ordem, título, variante, cenário, identidade visual; criar prompt de arte anotado com versão e restrições. Não começar uma nova página antes que o ID atual esteja resolvido.
@@ -48,6 +48,7 @@ Quatro percursos: Passagem Fria + resistir; Passagem Fria + desviar; Terras de C
 Bloquear a transição para PUBLICADA se faltar aprovação ou arquivo real. O estado GERADA não autoriza publicação definitiva.
 
 ## Uma execução segura
+Para a fila de 19 pendências, a decisão do autor de 05/12/2026 em `docs/TRANSFERENCIA_WORK_DUAS_LUAS.md` prevalece quanto a custo e aprovações intermediárias: não pedir aprovação de rotina; registrar validação técnica separadamente da aprovação humana final. Não reativar API paga.
 O comando “gerar as imagens” deve: verificar disponibilidade da ferramenta de imagem, roteiro, referências, diretórios e permissões GitHub; produzir manifesto de 26 IDs; **pular as imagens já aprovadas** 01–05 e 10A; trabalhar na próxima pendência em ordem; persistir cada sucesso e incidente para retomada sem duplicação; parar e reportar bloqueios. Se houver capacidade de orquestrar chamadas sucessivas na sessão, continuar **uma por vez** apenas após o check; quando a execução precisar de nova interação, preservar estado e informar o ponto exato.
 
 ## Entregáveis
