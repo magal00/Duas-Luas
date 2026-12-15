@@ -304,5 +304,7 @@
       "checagem_visual": null,
       "aprovacao_autor": null
     }
-  ]
+  ],
+  "fonte_texto_vigente": "docs/capitulo_III/roteiro_editorial_aprovado_2026-12-04.md",
+  "nota_fontes": "fonte_texto identifica a fonte legada registrada no manifesto anterior; não usar para novas artes nem inferir compatibilidade visual com a revisão de dezembro. fonte_texto_vigente é a única fonte atual de diálogos. Aprovações e arquivos originais permanecem intactos."
 }
