@@ -6,7 +6,7 @@ Criar uma revista ilustrada a partir de **diálogos aprovados**, **uma imagem po
 
 ## 1. Onde estão as fontes
 - Bíblia/linha mestra: `docs/biblia_universo_e_historia.md` e documentos oficiais DOCX do projeto.
-- Roteiro de diálogos: `.agents/skills/duas-luas-ilustracao/references/dialogos_aprovados.md`.
+- Roteiro único vigente de diálogos: `docs/capitulo_III/roteiro_editorial_aprovado_2026-12-04.md`. A versão de outubro em `.agents/skills/duas-luas-ilustracao/references/dialogos_aprovados.md` é histórica.
 - Direção visual: `.agents/skills/duas-luas-ilustracao/references/direcao_visual.md`.
 - Instruções do Codex: `.agents/skills/duas-luas-ilustracao/SKILL.md`.
 - Imagens aprovadas: `assets/capitulo_III/aprovadas/`.
@@ -25,7 +25,7 @@ Páginas 01–05 comuns; rotas alternativas 06A–10A (Passagem Fria) e 06B–10
 5. **Gerar exatamente uma imagem por solicitação/geração**. Se não houver ferramenta de imagens instalada, preparar prompt e indicar dependência — não alegar geração.
 6. Conferir visualmente: número/rota, título, personagens, ordem de eventos, objetos proibidos, todos os balões **literalmente** e vinculação de cada fala ao personagem.
 7. Se texto falhar, criar **arte-base sem letras** e montar balões em camada de texto editável; conferir novamente. Jamais omitir, resumir ou inventar falas.
-8. Entregar prévia com identificador de versão e aguardar **aprovação expressa**. Marcar como GERADA não equivale a APROVADA.
+8. Entregar prévia com identificador de versão. Na fila das 19 pendências do Capítulo III, seguir `docs/TRANSFERENCIA_WORK_DUAS_LUAS.md` (05/12/2026): não exigir aprovações intermediárias de rotina; validação técnica não equivale a aprovação humana, que continua necessária para publicação definitiva.
 9. Após aprovação, preservar original, registrar caminho/identificador, versão e data, e publicar em `assets/capitulo_III/aprovadas/` sem sobrescrever aprovações antigas.
 
 ## 4. Estados
