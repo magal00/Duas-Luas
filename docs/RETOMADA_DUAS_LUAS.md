@@ -1,5 +1,5 @@
 # Duas Luas — arquitetura e ponto de retomada
-Versão 0.5 — 15/12/2026. Registro operacional inicial, em validação. Não altera cânone, roteiro ou artes aprovadas.
+Versão 0.6 — 15/12/2026. Registro operacional inicial, em validação. Não altera cânone, roteiro ou artes aprovadas.
 ## 1. Biblioteca única, mesa de trabalho pequena
 GitHub (magal00/Duas-Luas, branch main) é a biblioteca mestre definida pelo autor. Regra de consolidação de 15/12: quando fontes forem complementares, integrar conteúdo sem duplicação; quando conflitarem, resolver por aprovação/precedência explícita, ou registrar decisão pendente do autor. Manter uma única fonte vigente por assunto; versões superadas ficam apenas como histórico, sem competir na retomada. Não apagar evidência de aprovação nem substituir conteúdo aprovado sem autorização. Os sete DOCX oficiais anexados ao projeto ChatGPT continuam fontes primárias até que suas cópias integrais no GitHub sejam verificadas. Não tratar compilação como substituto integral. O projeto ChatGPT guarda instruções curtas de inicialização; chats são mesas de trabalho descartáveis, não o único arquivo de decisões. Não depender de histórico implícito. Não carregar todas as imagens ou todos os arquivos em cada sessão.
 ## 2. Índice de fontes e precedência
@@ -25,3 +25,6 @@ Releitura após gravação confirmou: README aponta para este índice; roteiro v
 
 ## 8. Consolidação operacional de 15/12/2026
 Consultar [Base operacional consolidada v0.1](BASE_OPERACIONAL_CONSOLIDADA.md) para as regras comuns de produção, direção visual, bounds, PDCA, estados, voz, custo e entrega. Consolidação documental para validação, não substitui os DOCX oficiais nem altera o Motor aprovado; fontes especializadas e histórico preservados. Nenhum roteiro ou arte foi alterado. Prioridade atual: validar a base, recuperar fontes textuais integrais faltantes e testar retomada textual em novo chat; a etapa visual está suspensa a pedido do autor nesta conversa. Não carregar nem gerar imagens por padrão. A seção 4 mantém a fila de produção futura, não uma ordem para iniciar geração agora.
+
+## 9. Primeira amostra visual recebida em 15/12
+[Calibração visual provisória 01, 02 e 05](capitulo_III/calibracao_visual_amostra_01_02_05_2026-12-15.md): pixels efetivamente inspecionados nesta conversa; três amostras anexadas, binários não transferidos ao GitHub nem comparados por hash com os originais. Receber referências em pequenos grupos e validar direção artística antes de gerar; etapa atual é calibração, não produção automática. Preservar roteiro dezembro e artes aprovadas. Próxima produção futura 06B.
