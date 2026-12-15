@@ -11,7 +11,7 @@ Criar uma revista ilustrada a partir de **diálogos aprovados**, **uma imagem po
 - Instruções do Codex: `.agents/skills/duas-luas-ilustracao/SKILL.md`.
 - Imagens aprovadas: `assets/capitulo_III/aprovadas/`.
 - Manifesto de aprovação: `docs/imagens_aprovadas_capitulo_III.json`.
-- Arquivo da última página: `docs/capitulo_III/dialogo_pagina_20_aprovado.md`.
+- Última página: seção 20/20 do roteiro vigente; não há transcrição paralela ativa.
 - Workflow existente: `.github/workflows/publicar-imagens-aprovadas.yml`.
 
 ## 2. Mapa editorial e navegação
