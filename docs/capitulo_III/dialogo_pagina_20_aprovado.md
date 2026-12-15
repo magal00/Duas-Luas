@@ -1,49 +1,5 @@
-# O Mundo das Duas Luas — Capítulo III: Os Rastros da Queda
+# Referência redirecionada — Página 20/20
 
-## PÁGINA 20/20 — O som do interior
+Para locução, falas, efeitos e notas, consultar a seção Página 20/20 da [única fonte editorial vigente](https://github.com/magal00/Duas-Luas/blob/main/docs/capitulo_III/roteiro_editorial_aprovado_2026-12-04.md). Não existe uma transcrição paralela vigente.
 
-**Fonte:** roteiro de diálogos aprovados de 28/10/2026, incluído no pacote Duas_Luas_Skill_Para_Codex(1).zip.
-
-**Anão:** — Não gosto disso.
-
-**Mago:** — Imagino que não.
-
-**Anão:** — Não gosto do tamanho. Não gosto da cor. Não gosto de uma coisa desaparecer e voltar como se nada tivesse acontecido.
-
-**Mago:** — Fico aliviado em saber que, desta vez, estamos completamente de acordo.
-
-**Efeito sonoro: CLANG!**
-
-**Anão:** — Você ouviu isso?
-
-**Mago:** — Ouvi.
-
-**Anão:** — Diga que foi o vento.
-
-**Mago:** — O vento não faz esse tipo de som.
-
-**Efeito sonoro: CLANG!**
-
-**Anão:** — Há alguma coisa lá dentro.
-
-**Mago:** — Sim.
-
-**Anão:** — E imagino que a sua brilhante ideia seja descermos até lá.
-
-**Mago:** — Na verdade... era exatamente isso que eu estava pensando.
-
-**Anão:** — Claro que era.
-
-**Mago:** — Seja o que for... pode estar ligado ao eclipse. À perda da magia. A tudo o que aconteceu.
-
-**Anão:** — Então isso não é mais só uma missão do rei.
-
-**Mago:** — Não. Agora é maior do que isso.
-
-**Anão:** — Então amanhã descemos.
-
-**Mago:** — Amanhã descemos.
-
-**Efeito sonoro: CLANG!**
-
-**FIM DO CAPÍTULO III — OS RASTROS DA QUEDA**
+O extrato de outubro permanece no [histórico do GitHub](https://github.com/magal00/Duas-Luas/blob/19dd7f712df96ae70b84c3bab00a5bbee19e0cef/docs/capitulo_III/dialogo_pagina_20_aprovado.md) e não deve ser usado para produção.
