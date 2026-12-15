@@ -1,5 +1,5 @@
 # Duas Luas — arquitetura e ponto de retomada
-Versão 0.8 — 15/12/2026. Registro operacional inicial, em validação. Não altera cânone, roteiro ou artes aprovadas.
+Versão 0.9 — 15/12/2026. Registro operacional inicial, em validação. Não altera cânone, roteiro ou artes aprovadas.
 ## 1. Biblioteca única, mesa de trabalho pequena
 GitHub (magal00/Duas-Luas, branch main) é a biblioteca mestre definida pelo autor. Regra de consolidação de 15/12: quando fontes forem complementares, integrar conteúdo sem duplicação; quando conflitarem, resolver por aprovação/precedência explícita, ou registrar decisão pendente do autor. Manter uma única fonte vigente por assunto; versões superadas ficam apenas como histórico, sem competir na retomada. Não apagar evidência de aprovação nem substituir conteúdo aprovado sem autorização. Os sete DOCX oficiais anexados ao projeto ChatGPT continuam fontes primárias até que suas cópias integrais no GitHub sejam verificadas. Não tratar compilação como substituto integral. O projeto ChatGPT guarda instruções curtas de inicialização; chats são mesas de trabalho descartáveis, não o único arquivo de decisões. Não depender de histórico implícito. Não carregar todas as imagens ou todos os arquivos em cada sessão.
 ## 2. Índice de fontes e precedência
@@ -34,3 +34,7 @@ Autor optou por testar uma nova edição a partir da 01 para coerência artísti
 
 ## 11. Piloto 01 v05 para avaliação visual (15/12)
 Nova geração v04 reprovada por diálogos inventados e 01/26. Alternativa v05: composição híbrida, panorama recém-gerado com locução e número corrigidos editorialmente, quadros inferiores e sete balões da referência 01 preservados. Inspeção visual confirma sete falas, locução e 01/20; sem desfoque introduzido nos balões. Arquivo local Duas_Luas_C03_P01_piloto_v05.png, 1199 × 1312 px; binário não enviado ao GitHub. Estado: prévia para aprovação do autor, não arte integralmente nova. Não substituir originais. Antes de escalar, validar se composição híbrida atende ao padrão desejado; método de geração integral com texto correto ainda não homologado.
+
+
+## 12. Aprovação expressa da 01 v05
+Autor aprovou a página 01 v05 e sua direção artística e autorizou continuar para a 02. Edição experimental separada; não substituir originais. A 01 v05 é híbrida, e o arquivo ainda não tem publicação binária verificada no GitHub. Página 02 em produção, não aprovada. Fonte literal de dezembro; 20 páginas por percurso, 26 artes. Preservar dez machados lançados e o décimo primeiro na mão; último balão do anão. Não declarar produção concluída sem conferência.
