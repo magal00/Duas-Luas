@@ -1,5 +1,5 @@
 # Duas Luas — arquitetura e ponto de retomada
-Versão 0.9 — 15/12/2026. Registro operacional inicial, em validação. Não altera cânone, roteiro ou artes aprovadas.
+Versão 0.10 — 15/12/2026. Registro operacional inicial, em validação. Não altera cânone, roteiro ou artes aprovadas.
 ## 1. Biblioteca única, mesa de trabalho pequena
 GitHub (magal00/Duas-Luas, branch main) é a biblioteca mestre definida pelo autor. Regra de consolidação de 15/12: quando fontes forem complementares, integrar conteúdo sem duplicação; quando conflitarem, resolver por aprovação/precedência explícita, ou registrar decisão pendente do autor. Manter uma única fonte vigente por assunto; versões superadas ficam apenas como histórico, sem competir na retomada. Não apagar evidência de aprovação nem substituir conteúdo aprovado sem autorização. Os sete DOCX oficiais anexados ao projeto ChatGPT continuam fontes primárias até que suas cópias integrais no GitHub sejam verificadas. Não tratar compilação como substituto integral. O projeto ChatGPT guarda instruções curtas de inicialização; chats são mesas de trabalho descartáveis, não o único arquivo de decisões. Não depender de histórico implícito. Não carregar todas as imagens ou todos os arquivos em cada sessão.
 ## 2. Índice de fontes e precedência
@@ -38,3 +38,7 @@ Nova geração v04 reprovada por diálogos inventados e 01/26. Alternativa v05: 
 
 ## 12. Aprovação expressa da 01 v05
 Autor aprovou a página 01 v05 e sua direção artística e autorizou continuar para a 02. Edição experimental separada; não substituir originais. A 01 v05 é híbrida, e o arquivo ainda não tem publicação binária verificada no GitHub. Página 02 em produção, não aprovada. Fonte literal de dezembro; 20 páginas por percurso, 26 artes. Preservar dez machados lançados e o décimo primeiro na mão; último balão do anão. Não declarar produção concluída sem conferência.
+
+
+## 13. Piloto 02 — alternativas para avaliação
+Duas prévias novas geradas e lidas visualmente: ambas apresentam título correto, 02/20 e as 9/9 falas literais de dezembro em ordem e atribuídas aos locutores corretos. Sem magia ativa. Alternativa A: 1312 × 1199, SHA256 5d4908f0b61c7e9342056c5b635d03c9a393650d7eaaa09c8ade5d46908ae0a9; alternativa B: 1199 × 1312, SHA256 6d5aef60848f6a10ca98b413c3df7043e6ec526ab9a7771655800e93c7cf33c2. B recomendada pela orientação e proporção idênticas à 01 v05. Ressalva de composição: planos de rosto repetidos em ambas. Arquivos locais verificados, binários não publicados. Nenhuma aprovação humana da 02 ainda; preservar originais. Não avançar para 03 sem persistência verificável ou explicitar bloqueio.
