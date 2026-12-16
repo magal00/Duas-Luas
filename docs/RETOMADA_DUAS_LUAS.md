@@ -58,3 +58,7 @@ Duas chamadas de geração destinadas à 03 repetiram a página 02 com alteraç�
 
 ## Aprovação expressa da nova página 02 — 15/12/2026
 O autor declarou: ‘A imagem número dois está aprovada’ e solicitou continuar. A aprovação refere-se à última geração integral exibida na conversa, com nove falas de dezembro, anexo file_00000000c5b4820eaf447f67e8c2083e, geração 19e49c66-3222-49e5-8a2f-881dfb832c3d. Binário ainda não confirmado no GitHub; não sobrescrever originais. Próxima página da edição nova: 03 — Os primeiros rastros, onze falas, árvores arrancadas e marcas profundas, sem fragmento metálico. 01 e 02 aprovadas pelo autor na nova edição.
+
+
+## Página 03 — ciclo de três tentativas
+Primeira tentativa (anexo file_00000000ab94820ea0c8523bb07e2db8): 11 falas presentes, mas dois balões iniciais invertidos na ordem de leitura, pontuação divergente em fala sobre gigantes, capuz ausente e cabeçalho divergente da 02. Candidata à correção, não aprovada. Segunda e terceira tentativas reprovadas por texto inventado e/ou página incorreta, antecipação de metal na segunda. Estado: CORRIGIR 03, sem publicação binária verificada. Próxima ação: corrigir a primeira candidata ou gerar arte limpa e compor os balões com roteiro literal; manter capuz roxo e cabeçalho da 02. Não avançar para 04 antes de passar na conferência. 01 e 02 permanecem aprovadas. Nenhuma arte anterior substituída.
