@@ -42,3 +42,7 @@ Autor aprovou a página 01 v05 e sua direção artística e autorizou continuar 
 
 ## 13. Piloto 02 — alternativas para avaliação
 Duas prévias novas geradas e lidas visualmente: ambas apresentam título correto, 02/20 e as 9/9 falas literais de dezembro em ordem e atribuídas aos locutores corretos. Sem magia ativa. Alternativa A: 1312 × 1199, SHA256 5d4908f0b61c7e9342056c5b635d03c9a393650d7eaaa09c8ade5d46908ae0a9; alternativa B: 1199 × 1312, SHA256 6d5aef60848f6a10ca98b413c3df7043e6ec526ab9a7771655800e93c7cf33c2. B recomendada pela orientação e proporção idênticas à 01 v05. Ressalva de composição: planos de rosto repetidos em ambas. Arquivos locais verificados, binários não publicados. Nenhuma aprovação humana da 02 ainda; preservar originais. Não avançar para 03 sem persistência verificável ou explicitar bloqueio.
+
+
+## 13. Tentativa inicial da página 02 — 15/12
+Geração nativa devolveu uma página 01 com diálogos não autorizados, nomes e elementos visuais divergentes. Reprovada. A página 02 da nova edição continua pendente, sem aprovação e sem publicação. Não avançar à 03. Próxima ação: gerar arte especificamente da 02 e conferir os nove diálogos de dezembro, atribuição e número 02/20; se necessário, separar arte de composição tipográfica. Nenhuma arte original alterada.
