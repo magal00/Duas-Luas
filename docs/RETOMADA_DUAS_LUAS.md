@@ -54,3 +54,7 @@ Autor autorizou prosseguir imediatamente, sem esperar pelas tarefas agendadas. N
 
 ## 15. Página 03 — tentativas de geração em 15/12
 Duas chamadas de geração destinadas à 03 repetiram a página 02 com alterações não solicitadas de figurino e cabeçalho. Ambas reprovadas para 03, não substituem a 02 conferida na seção 14. Página 03 continua pendente; roteiro oficial consultado: Os primeiros rastros, 11 falas, árvores arrancadas, marcas profundas, sem fragmentos metálicos. Próxima execução deve retomar 03 com contexto isolado da 02 e o roteiro literal; antes de publicar, recuperar e arquivar o PNG da 02 identificado na seção 14. Não gastar novas tentativas repetindo o mesmo contexto sem ajuste. Nenhuma arte original alterada.
+
+
+## Aprovação expressa da nova página 02 — 15/12/2026
+O autor declarou: ‘A imagem número dois está aprovada’ e solicitou continuar. A aprovação refere-se à última geração integral exibida na conversa, com nove falas de dezembro, anexo file_00000000c5b4820eaf447f67e8c2083e, geração 19e49c66-3222-49e5-8a2f-881dfb832c3d. Binário ainda não confirmado no GitHub; não sobrescrever originais. Próxima página da edição nova: 03 — Os primeiros rastros, onze falas, árvores arrancadas e marcas profundas, sem fragmento metálico. 01 e 02 aprovadas pelo autor na nova edição.
